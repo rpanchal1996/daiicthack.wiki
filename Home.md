@@ -73,7 +73,7 @@ Krisha is a rising junior who has worked on the integration of templates and vie
 
 Avais is a final-year student, also from CS, working on the backend and microservices along with the offline functionality of the webapp. A former Google Summer of Code participant, he likes to spend his time playing around with Python and Tensorflow.
 
-<img src="http://www.kiceducation.com/wp-content/uploads/2016/03/Rudresh.jpg" height="150" width="150">
+<img src="https://avatars1.githubusercontent.com/u/15156643?s=460&v=4" height="150" width="150">
 
 Rudresh is the "coder" that stayed up all of the last night working on streamlining core workflows, building APIs and end points, and working on the backend of the webapp. He is also in the final year of his studies and claims that he will 'pass out' soon (pun unintended).
 
